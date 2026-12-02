@@ -41,6 +41,9 @@ local general = {
   { "y", '"+y', mode = { "n", "x" }, silent = true, desc = "Yank to system clipboard" },
   { "Y", '"+Y', silent = true, desc = "Yank line to system clipboard" },
 
+  -- record current pos before mouse click
+  { "<LeftMouse>", "<Cmd>normal! m'<CR><LeftMouse>", mode = {"n", "i", "x", "s", "o", "c"}, desc = "Save position of cursor to jump list before jumping to mouse" },
+
   -- terminal
   { "<F4>", ":sp term://", desc = "Open terminal split" },
   { "<C-q>", "<C-\\><C-n>", mode = "t", desc = "Leave terminal mode" },
